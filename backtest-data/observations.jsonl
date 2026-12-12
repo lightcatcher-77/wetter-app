@@ -883,3 +883,4 @@
 {"time":"2026-12-10T12:30:00+00:00","temp":7.7,"precip_mm":0.12,"station":"Halblech-Bayernieder","dist_m":0,"source":"brightsky"}
 {"time":"2026-12-11T06:00:00+00:00","temp":4.7,"precip_mm":0.24,"station":"Halblech-Bayernieder","dist_m":0,"source":"brightsky"}
 {"time":"2026-12-12T00:00:00+00:00","temp":0.9,"precip_mm":0,"station":"Halblech-Bayernieder","dist_m":0,"source":"brightsky"}
+{"time":"2026-12-12T15:00:00+00:00","temp":1.1,"precip_mm":0,"station":"Halblech-Bayernieder","dist_m":0,"source":"brightsky"}
